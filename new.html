@@ -1,0 +1,47 @@
+<html>
+<head> <title></title></head>
+<body style="background-color: #971abd;"> 
+    <h1 style="text-align: center;"><b>VERIFY FIRST</b></h1>
+    <p style="text-align: center;color: #ff0000;">  
+    
+NAME:<input type="text" name="name" placeholder="Enter your name">
+<br>
+<br>
+EMAIL:<input type="email" name="email" placeholder="Enter your email">
+<br>
+<br>
+PASSWORD:<input type="password" name="password" placeholder="Enter your password">
+<br>
+<br>
+PHONE NUMBER:<input type="text" name="phone number" placeholder="Enter phone number">
+<br>
+<br>
+<button  onclick="document.location='info.html'; alert('Verification successful!')" >Verify</button>
+</p>
+<center>
+<label>SELECT YOUR REGION:</label><br>
+        <select name="region" required>
+            <option value="">Select Region</option>
+            <option>ASIA</option>
+            <option>EUROPE</option>
+            <option>NORTH AMERICA</option>
+            <option>SOUTH AMERICA</option>
+            <option>AFRICA</option>
+            <option>AUSTRALIA</option>
+        </select>
+        <br>
+        <br>
+        <input type="checkbox" name="terms" required onclick="alert('Please agree to the terms and conditions');"> I agree to the terms and conditions
+        <br><br>
+
+        <button type="button" 
+        onclick="alert('Verification successful!'); document.location='content.html';">
+            SIGN UP
+        </button>
+
+        </center>
+
+    </form>
+
+</body>
+</html>   
